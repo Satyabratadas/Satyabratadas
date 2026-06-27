@@ -161,6 +161,15 @@ idge the gap between theory and implementation by applying core mathematical pri
 
 ---
 
+### 👨‍💻 LeetCode Progress
+<p align="center">
+  <a href="https://leetcode.com/u/Satyabratadas10/">
+    <img src="https://leetcard.jacoblin.cool/Satyabratadas10?theme=dark&font=Nunito&ext=heatmap" alt="LeetCode Stats" />
+  </a>
+</p>
+
+---
+
 ### 🐍 Contribution Snake
 <p align="center">
   <picture>
