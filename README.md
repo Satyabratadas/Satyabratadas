@@ -153,12 +153,11 @@ I bridge the gap between theory and implementation by applying core mathematical
 
 ### 📊 GitHub Stats
 
-<!-- If these cards are blank, deploy your own github-readme-stats instance on Vercel
-     (with a PAT env var) and replace "github-readme-stats-sigma-five.vercel.app" below with your deployment's domain. -->
+<!-- Stats served from my own Vercel instance (github-readme-stats fork, PAT_1 env var). -->
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Satyabratadas&show_icons=true&hide_border=true&bg_color=0d1117&title_color=2EA043&icon_color=2EA043&text_color=a1a1aa&count_private=true&include_all_commits=true" height="180"/>
+  <img src="https://github-readme-stats-steel-kappa-65.vercel.app/api?username=Satyabratadas&show_icons=true&hide_border=true&bg_color=0d1117&title_color=2EA043&icon_color=2EA043&text_color=a1a1aa&count_private=true&include_all_commits=true" height="180"/>
   &nbsp;
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Satyabratadas&layout=compact&hide_border=true&bg_color=0d1117&title_color=2EA043&text_color=a1a1aa&langs_count=10" height="180"/>
+  <img src="https://github-readme-stats-steel-kappa-65.vercel.app/api/top-langs/?username=Satyabratadas&layout=compact&hide_border=true&bg_color=0d1117&title_color=2EA043&text_color=a1a1aa&count_private=true&langs_count=10" height="180"/>
 </p>
 
 <p align="center">
