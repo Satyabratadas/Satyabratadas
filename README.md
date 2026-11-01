@@ -28,10 +28,10 @@
     <img src="https://img.shields.io/badge/-Portfolio-0d1117?style=for-the-badge&logo=safari&logoColor=57F287" />
   </a>
   <a href="https://devpost.com/satyabratadas996">
-  <img src="https://img.shields.io/badge/-Devpost-003E54?style=for-the-badge&logo=devpost&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Devpost-0d1117?style=for-the-badge&logo=devpost&logoColor=57F287" />
   </a>
   <a href="https://www.hackerrank.com/profile/dassatyabrata557">
-  <img src="https://img.shields.io/badge/-HackerRank-0d1117?style=for-the-badge&logo=hackerrank&logoColor=57F287" />
+    <img src="https://img.shields.io/badge/-HackerRank-0d1117?style=for-the-badge&logo=hackerrank&logoColor=57F287" />
   </a>
 </p>
 
@@ -52,7 +52,7 @@ With **2.5+ years of professional engineering experience**, I have transitioned 
 - **System Reliability**: Leveraging a deep background in low-latency communication and secure infrastructures to build AI systems that are both performant and reliable under production loads.
 
 ### 🧠 Mathematical Foundations in AI
-idge the gap between theory and implementation by applying core mathematical principles to my engineering workflows:
+I bridge the gap between theory and implementation by applying core mathematical principles to my engineering workflows:
 
 * **Optimization:** Minimizing loss functions via Gradient Descent:
   $$\theta_{t+1} = \theta_t - \eta \nabla J(\theta_t)$$
@@ -69,6 +69,8 @@ idge the gap between theory and implementation by applying core mathematical pri
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" />
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/Bash-333333?style=for-the-badge&logo=gnu-bash&logoColor=white" />
   <img src="https://img.shields.io/badge/LaTeX-47A141?style=for-the-badge&logo=latex&logoColor=white" />
@@ -83,7 +85,6 @@ idge the gap between theory and implementation by applying core mathematical pri
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-  
 </p>
 
 **Mobile & Frontend Development**
@@ -91,6 +92,7 @@ idge the gap between theory and implementation by applying core mathematical pri
   <img src="https://img.shields.io/badge/SwiftUI-007ACC?style=for-the-badge&logo=swift&logoColor=white" />
   <img src="https://img.shields.io/badge/UIKit-1572B6?style=for-the-badge&logo=apple&logoColor=white" />
   <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
@@ -102,6 +104,7 @@ idge the gap between theory and implementation by applying core mathematical pri
 **Backend & Infrastructure**
 <p align="left">
   <img src="https://img.shields.io/badge/FastAPI-009485?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/Microservices-57F287?style=for-the-badge&logo=architecture&logoColor=white" />
   <img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=api&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
@@ -132,11 +135,12 @@ idge the gap between theory and implementation by applying core mathematical pri
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **⚽ JuggleIQ**| Real-time soccer juggling tracker using advanced Pose Estimation. | Python, OpenCV, YOLO, MediaPipe |
-| **🧠 SummarIQ** | AI-powered PDF summarizer for scientific papers | Python, NLP, LLM |
-| **🚢 Ship Detection** | Ship detection from satellite imagery | Python, PyTorch, CV |
-| **🌦️ Weather Clima** | iOS weather app featuring live data integration | Swift |
-| **🛡️ WiProtect** | iOS app to assess Wi-Fi security (WPA/WPA2/WPA3) | Swift |
+| **🐊 [Albie](https://github.com/builtbyd3v/Albie)** 🏆 | Mixed reality engineering desk on Meta Quest 3 with an AI gator that codes, trains models and edits CAD by voice. **1st Place + MLH Best Open Source @ Gator Hack V.** | C#, Unity, Meta Quest 3, LLMs |
+| **🛡️ [PatchWarden](https://github.com/AIForge10/patchwarden)** | Autonomous incident-response agent that reproduces a crash in a sandbox, writes a verified fix, and opens a pull request. | Python, AI Agents, Sandboxing |
+| **📈 [BackFill](https://github.com/AIForge10/BackFill)** | Event-driven quant trading research using historical FDA drug shortage data, supplier intelligence, Python backtesting, and Solana-based research verification. | Python, Backtesting, Solana |
+| **⚽ [JuggleIQ](https://github.com/SportsAnalytics10/JuggleIQ)** | CV-based soccer analytics: real-time ball tracking, pose estimation, touch detection, and skill assessment. | Python, YOLO, MediaPipe, Kalman Filter |
+| **🩺 [RehabBuddy](https://github.com/AIForge10/RehabBuddy)** | AI rehabilitation platform with real-time joint-angle estimation and voice-assisted exercise monitoring for physical therapy. | TypeScript, MediaPipe Pose, CV |
+| **🍽️ [Intelligent Bistro](https://github.com/Satyabratadas/intelligent-bistro)** | AI-powered restaurant ordering app with conversational cart management and natural-language food ordering. | React Native (Expo), Node.js, Gemini AI |
 
 ---
 
@@ -149,10 +153,12 @@ idge the gap between theory and implementation by applying core mathematical pri
 
 ### 📊 GitHub Stats
 
+<!-- If these cards are blank, deploy your own github-readme-stats instance on Vercel
+     (with a PAT env var) and replace "github-readme-stats-sigma-five.vercel.app" below with your deployment's domain. -->
 <p align="center">
   <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Satyabratadas&show_icons=true&hide_border=true&bg_color=0d1117&title_color=2EA043&icon_color=2EA043&text_color=a1a1aa&count_private=true&include_all_commits=true" height="180"/>
   &nbsp;
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Satyabratadas&layout=compact&hide_border=true&bg_color=0d1117&title_color=2EA043&text_color=a1a1aa&count_private=true&langs_count=10" height="180"/>
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Satyabratadas&layout=compact&hide_border=true&bg_color=0d1117&title_color=2EA043&text_color=a1a1aa&langs_count=10" height="180"/>
 </p>
 
 <p align="center">
@@ -186,5 +192,5 @@ idge the gap between theory and implementation by applying core mathematical pri
   <img src="https://capsule-render.vercel.app/api?type=waving&color=57F287&height=100&section=footer" />
 </p>
 <p align="center">
-  <b>Gainesville, Florida, USA</b> · <a href="mailto:satyabradas@ufl.edu">satyabradas@ufl.edu</a> · +1 786 636 5501 ·
+  <b>Gainesville, Florida, USA</b> · <a href="mailto:satyabrata.das1312@gmail.com">satyabrata.das1312@gmail.com</a> · +1 786 636 5501
 </p>
