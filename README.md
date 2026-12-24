@@ -88,6 +88,16 @@ I build computer vision and AI agent systems that run in real time on ordinary h
 ### Activity
 
 <p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Satyabratadas&hide_border=true&background=0b1012&ring=ff8a3d&fire=ff8a3d&currStreakLabel=ff8a3d&sideLabels=aab1af&currStreakNum=f3f1ea&sideNums=f3f1ea&dates=aab1af" alt="GitHub contribution streak" />
+</p>
+
+<!-- Stats served from my own Vercel instance (github-readme-stats fork, PAT_1 env var). -->
+<p align="center">
+  <img src="https://github-readme-stats-steel-kappa-65.vercel.app/api?username=Satyabratadas&show_icons=true&hide_border=true&bg_color=0b1012&title_color=ff8a3d&icon_color=ff8a3d&text_color=aab1af&count_private=true&include_all_commits=true" height="180" alt="GitHub stats for Satyabratadas" />
+  <img src="https://github-readme-stats-steel-kappa-65.vercel.app/api/top-langs/?username=Satyabratadas&layout=compact&hide_border=true&bg_color=0b1012&title_color=ff8a3d&text_color=aab1af&count_private=true&langs_count=10" height="180" alt="Most used languages" />
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-season.svg" />
@@ -103,23 +113,9 @@ I build computer vision and AI agent systems that run in real time on ordinary h
   </picture>
 </p>
 
-<details>
-<summary>GitHub and LeetCode stats</summary>
-<br />
-
-<!-- Stats served from my own Vercel instance (github-readme-stats fork, PAT_1 env var). -->
-<p align="center">
-  <img src="https://github-readme-stats-steel-kappa-65.vercel.app/api?username=Satyabratadas&show_icons=true&hide_border=true&bg_color=0b1012&title_color=ff8a3d&icon_color=ff8a3d&text_color=aab1af&count_private=true&include_all_commits=true" height="180" alt="GitHub stats for Satyabratadas" />
-  <img src="https://github-readme-stats-steel-kappa-65.vercel.app/api/top-langs/?username=Satyabratadas&layout=compact&hide_border=true&bg_color=0b1012&title_color=ff8a3d&text_color=aab1af&count_private=true&langs_count=10" height="180" alt="Most used languages" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Satyabratadas&hide_border=true&background=0b1012&ring=ff8a3d&fire=ff8a3d&currStreakLabel=ff8a3d&sideLabels=aab1af&currStreakNum=f3f1ea&sideNums=f3f1ea&dates=aab1af" alt="GitHub contribution streak" />
-</p>
 <p align="center">
   <a href="https://leetcode.com/u/Satyabratadas10/"><img src="https://leetcard.jacoblin.cool/Satyabratadas10?theme=dark&font=Nunito&ext=heatmap" alt="LeetCode problems solved and activity heatmap" /></a>
 </p>
-
-</details>
 
 <p align="center">
   Gainesville, Florida · <a href="mailto:satyabrata.das1312@gmail.com">satyabrata.das1312@gmail.com</a>
